@@ -1,5 +1,5 @@
 
-## Por motivos técnicos (sem luz há dois dias) não pude concluir algumas etapas do projeto. Já enviei uma solicitação para suporte. Enquanto aguardo uma resposta estou enviando a parte concluída do projeto. Criei e fiz alterações em persona, agents, skills,  
+## Por motivos técnicos (sem luz há dois dias) não pude concluir algumas etapas do projeto. Já enviei uma solicitação para suporte. Enquanto aguardo uma resposta estou enviando a parte concluída do projeto. Criei e fiz alterações em persona, agents, skills e knowledge.
 
 
 
