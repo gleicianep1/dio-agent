@@ -1,3 +1,8 @@
+
+## Por motivos técnicos (sem luz há dois dias) não pude concluir algumas etapas do projeto. Já enviei uma solicitação para suporte. Enquanto aguardo uma resposta estou enviando a parte concluída do projeto. Criei e fiz alterações em persona, agents, skills,  
+
+
+
 # 🤖 DIO Agent
 
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
